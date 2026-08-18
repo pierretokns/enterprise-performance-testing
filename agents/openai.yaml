@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enterprise Performance Testing"
+  short_description: "Evidence-driven scale and resilience testing"
+  default_prompt: "Use $enterprise-performance-testing to design and run an evidence-driven scale, soak, fault, or upgrade test for this service."
